@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZENITH RIG | Elite Hardware Architecture</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-white selection:bg-purple-600">
+
+    <nav class="fixed top-0 w-full z-[100] px-10 py-6 flex justify-between items-center backdrop-blur-md border-b border-purple-900/30">
+        <div class="text-2xl font-black tracking-widest italic uppercase">Zenith<span class="text-purple-500">Rig</span></div>
+        <div class="hidden md:flex gap-10 text-xs font-bold uppercase tracking-[0.2em] text-gray-400">
+            <a href="#about" class="hover:text-purple-400 transition">Philosophy</a>
+            <a href="#inventory" class="hover:text-purple-400 transition">Inventory</a>
+            <a href="#game" class="hover:text-purple-400 transition">Terminal</a>
+            <a href="#faq" class="hover:text-purple-400 transition">Intel</a>
+        </div>
+    </nav>
+
+    <section class="relative h-screen flex flex-col justify-center items-center overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-purple-900/20 via-black to-black -z-10"></div>
+        <h1 class="text-[10vw] font-black leading-none uppercase tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-white to-purple-800">
+            Ascend.
+        </h1>
+        <p class="mt-6 text-gray-400 uppercase tracking-[0.6em] text-sm">Boutique Hardware for the Digital Elite</p>
+    </section>
+
+    <section id="about" class="py-32 px-10 max-w-7xl mx-auto grid md:grid-cols-2 gap-24">
+        <div>
+            <h2 class="text-5xl font-bold mb-8 italic">Engineered <span class="text-purple-500">Excellence</span></h2>
+            <p class="text-xl text-gray-400 leading-relaxed mb-6">
+                What makes us stand out? Zenith Rig eliminates the silicon lottery. Every component is stress-tested in sub-zero environments to ensure maximum clock stability under load. We don't just build PCs; we architect thermal masterpieces.
+            </p>
+            <div class="flex gap-4">
+                <div class="border-l-2 border-purple-600 pl-4">
+                    <h3 class="text-xs uppercase text-purple-500 font-bold mb-1">Our Mission</h3>
+                    <p class="text-sm text-gray-300">To provide enthusiasts with the hardware required to push digital boundaries.</p>
+                </div>
+                <div class="border-l-2 border-purple-600 pl-4">
+                    <h3 class="text-xs uppercase text-purple-500 font-bold mb-1">Our Vision</h3>
+                    <p class="text-sm text-gray-300">To be the global cornerstone for boutique hardware craftsmanship.</p>
+                </div>
+            </div>
+        </div>
+        <div class="relative group">
+            <img src="https://images.unsplash.com/photo-1555617766-c94804975da3?q=80&w=1470&auto=format&fit=crop" alt="High End PC" class="rounded-2xl grayscale group-hover:grayscale-0 transition duration-700 border border-purple-500/20">
+        </div>
+    </section>
+
+    <section id="inventory" class="py-32 bg-zinc-950 px-10">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-black mb-16 uppercase italic tracking-widest text-center">Core Inventory</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-zinc-900 border border-white/5 p-6 rounded-3xl hover:border-purple-500 transition-all group">
+                    <img src="https://images.unsplash.com/photo-1591405351990-4726e331f141?q=80&w=1470&auto=format&fit=crop" class="w-full h-48 object-cover rounded-2xl mb-6 group-hover:scale-105 transition" alt="CPU Processor">
+                    <h4 class="text-xl font-bold italic mb-2">Binned Processors</h4>
+                    <p class="text-gray-500 text-sm">Pre-tested CPUs guaranteed to hit 6.0GHz+ stable clocks through extreme binning.</p>
+                </div>
+                
+                <div class="bg-zinc-900 border border-white/5 p-6 rounded-3xl hover:border-purple-500 transition-all group">
+                    <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?q=80&w=1470&auto=format&fit=crop" class="w-full h-48 object-cover rounded-2xl mb-6 group-hover:scale-105 transition" alt="GPU Graphic Card">
+                    <h4 class="text-xl font-bold italic mb-2">Thermal-Modded GPUs</h4>
+                    <p class="text-gray-500 text-sm">Custom repasted cards with high-conductivity thermal pads and custom backplates.</p>
+                </div>
+
+                <div class="bg-zinc-900 border border-white/5 p-6 rounded-3xl hover:border-purple-500 transition-all group">
+                    <img src="https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?q=80&w=1470&auto=format&fit=crop" class="w-full h-48 object-cover rounded-2xl mb-6 group-hover:scale-105 transition" alt="Keyboard and Mouse">
+                    <h4 class="text-xl font-bold italic mb-2">Tactile Interfaces</h4>
+                    <p class="text-gray-500 text-sm">Custom mechanical keyboards and ultra-light 8KHz polling mice for instant feedback.</p>
+                </div>
+
+                <div class="bg-zinc-900 border border-white/5 p-6 rounded-3xl hover:border-purple-500 transition-all group">
+                    <img src="https://images.unsplash.com/photo-1547082299-de196ea013d6?q=80&w=1470&auto=format&fit=crop" class="w-full h-48 object-cover rounded-2xl mb-6 group-hover:scale-105 transition" alt="Watercooling Loop">
+                    <h4 class="text-xl font-bold italic mb-2">Cryo-Cooling</h4>
+                    <p class="text-gray-500 text-sm">Hard-line liquid loops designed for sub-zero performance using industrial pumps.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="game" class="py-32 flex flex-col items-center">
+        <h2 class="text-5xl font-black mb-2 uppercase italic">Hardware Drop</h2>
+        <p class="text-purple-500 font-mono text-xs mb-12 tracking-[0.4em]">STABILIZE THE BUILD — CATCH THE PARTS</p>
+        
+        <div class="relative bg-zinc-900 rounded-3xl border-2 border-purple-500/30 overflow-hidden">
+            <canvas id="gameCanvas" width="800" height="500"></canvas>
+            <div id="gameOverlay" class="absolute inset-0 flex flex-col items-center justify-center bg-black/95">
+                <button onclick="startGame()" class="px-16 py-6 bg-purple-600 font-black text-2xl hover:bg-white hover:text-black transition-all rounded-full italic">
+                    INITIALIZE FORGE
+                </button>
+            </div>
+        </div>
+        <div class="mt-8 text-6xl font-black italic tracking-tighter">SCORE: <span id="score" class="text-purple-500">0</span></div>
+    </section>
+
+    <section id="faq" class="py-32 px-10 max-w-4xl mx-auto">
+        <h2 class="text-4xl font-bold mb-12 text-center italic">Technical Intel</h2>
+        <div class="space-y-4">
+            <details class="group bg-zinc-900 p-8 rounded-3xl cursor-pointer border border-white/5">
+                <summary class="list-none font-bold text-xl flex justify-between items-center group-hover:text-purple-400">
+                    Why choose binned hardware?
+                    <span class="text-purple-500 group-open:rotate-180 transition-transform">↓</span>
+                </summary>
+                <p class="mt-6 text-gray-400">Binned hardware guarantees you get the absolute best silicon performance, ensuring lower heat and higher overclocking potential compared to retail units.</p>
+            </details>
+            <details class="group bg-zinc-900 p-8 rounded-3xl cursor-pointer border border-white/5">
+                <summary class="list-none font-bold text-xl flex justify-between items-center group-hover:text-purple-400">
+                    What is the build lead time?
+                    <span class="text-purple-500 group-open:rotate-180 transition-transform">↓</span>
+                </summary>
+                <p class="mt-6 text-gray-400">Due to our extreme stress-testing protocols, custom liquid-cooled systems typically take 14-21 business days to ship.</p>
+            </details>
+        </div>
+    </section>
+
+    <footer class="py-20 text-center border-t border-white/5 text-gray-600 text-[10px] tracking-[0.5em] uppercase">
+        © 2026 ZENITH RIG ARCHITECTURE | STEVEN RAJ EDUARDO - UCOS 3-2
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
